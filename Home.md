@@ -1,3 +1,3 @@
-Welcome to the PBI-Inspector wiki!
+Welcome to the PBI Inspector wiki!
 
 
