@@ -1,5 +1,3 @@
-# Custom Rules Guide
-
 A PBI Inspector rules file is written in JSON. Rules can be written against any JSON file such as the Power BI report layout file or any Power BI theme file. A common use case is to write rules against the report layout file so the initial iterations of this documentation will focus on this. To test the report layout file we need to define a single "reportLayout" entry in the "pbiEntries" array as follows:
 
 ```
