@@ -110,7 +110,7 @@ Let's explain how the above example works:
 4.  In the rule's logic part, we use the "any" JsonLogic operator to find any visual in the array with a width smaller or equal to its height. The "var" JsonLogic operator accepts a [JsonPointer](https://docs.json-everything.net/pointer/basics/) path to find the width and height properties within the visual's config json node.
 5. Finally in the rule's expected result part, we specify *false* as we do not expect any visual to fail the test. If the *any* JsonLogic finds a visual on a page with a width smaller or equal to its height then the rule will return true for the report page iteration and report either an error or a warning depending on the value of its *logType* property.
 
-A true or false value is of limited value however as we don't have any information about which visuals failed. What would be a lot more useful would be to return an array of unique visual names that fail the test. The example below demonstrates how to do this by using the JsonLogic *map* operator. 
+A true or false test return value is of limited value however as we don't have any information about which visuals failed. What would be a lot more useful would be to return an array of unique visual names that fail the test. The example below demonstrates how to do this by using the JsonLogic *map* operator. In this case we *filter* the visuals' config array and return any visuals that are taller than wide, we then use the *map* operator to select each of those visuals' name. In the rule's expected result part, we specify an empty array (i.e. []) so that any returned populated array fails the test.  
 
 ```
 {
