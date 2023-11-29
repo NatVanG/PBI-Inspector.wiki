@@ -32,20 +32,23 @@ Accepts a JSON array of rectangle ids, x and y coordinates and width, height and
 
 ## strcontains
 
+Accepts a search string and regular expression as parameters. Returns the count of regular expression matches in the search string.
+
 ## symdiff
+
+Accepts two JSON array parameters, treat them as non-ordered sets, and returns a JSON array representing the symmetric difference of both sets.
 
 ## torecord
 
+Accepts an array of key/value pairs as parameter. Return a JSON record.
+
 ## tostring
+
+Accepts a JSON node as parameter and returns the equivalent stringified JSON.
 
 ## union
 
-
-
-
-
-
-
+Accepts two JSON array parameters, treat them as non-ordered sets, and returns a JSON array representing the union of both sets.
 
 
 
