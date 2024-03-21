@@ -1,4 +1,4 @@
-[Visual Calculations](https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-visual-calculations-overview) are very useful in many situations, however imagine that you have an enterprise Semantic Model with a "_Profit_" measure. Ideally you would want to guard against report authors duplicating this calculation as a Visual Calculation. Here is an example rule that returns an array of visuals names that contain Visual Calculations with a name containing the text "profit" or "margin".
+[Visual Calculations](https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-visual-calculations-overview) are very useful in many situations, however imagine that you have an enterprise Semantic Model with a "_Profit_" measure. Ideally you would want to guard against report authors duplicating this calculation as a Visual Calculation. Here is an example rule that inspects each page of a Power BI report and returns an array of visuals names that contain Visual Calculations with a name containing the text "profit" or "margin".
 
 ```
 {
